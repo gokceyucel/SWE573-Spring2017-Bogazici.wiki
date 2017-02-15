@@ -7,3 +7,6 @@
 - Don't put sensitive information i.e. passwords on GitHub
 - Make a time spent calculation
 - Create related issues for actions to be taken
+
+## Course #2 (14.02.2017)
+- Define requirements ?
