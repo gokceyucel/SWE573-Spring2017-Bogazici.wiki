@@ -1,4 +1,4 @@
-# Welcome to the SWE573-Spring2017-Bogazici wiki!
+# Welcome to the wiki!
 
 ## Swe573 Term Project
 
