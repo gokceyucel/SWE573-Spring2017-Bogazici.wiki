@@ -1,4 +1,6 @@
-# Welcome to the SWE573-Spring2017-Bogazici (Swe573 Term Project) wiki!
+# Welcome to the SWE573-Spring2017-Bogazici wiki!
+
+## Swe573 Term Project
 
 As discussed in class you are expected to develop an application (android or Web client) that harvests and aggregated content from Twitter.
 
