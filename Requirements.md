@@ -17,7 +17,7 @@ As this software will fetch and aggregate various Twitter data through it's api,
 ### 2.2 Membership System
 
 #### 2.2.1 Description
-Each user must create an account in order to use this application. This membership feature requires  user's twitter account information as well. A twitter login feature may be implemented.
+Each user must create an account in order to use this application. This membership feature requires  user's twitter account information as well. A twitter login feature should be implemented.
 #### 2.2.2 Functional Requirements
 - A Twitter account is required in order to create a user account.
 - System should provide Twitter Login feature for easy account creation.
