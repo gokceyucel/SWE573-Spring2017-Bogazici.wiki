@@ -21,5 +21,5 @@ Each user must create an account in order to use this application. This membersh
 #### 2.2.2 Functional Requirements
 - A Twitter account is required in order to create a user account.
 - System should provide Twitter Login feature for easy account creation.
-- Basic user information must be obtained from the person's Twitter account (like name, surname and email)
+- Basic user information must be obtained from the person's Twitter account (like name, surname and email) and stored in database.
 
