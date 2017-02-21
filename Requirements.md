@@ -12,8 +12,7 @@ The purpose of this document is to describe requirements of the application. Mor
 #### 2.1.1 Description
 As this software will fetch and aggregate various Twitter data through it's api, an application must be created on Twitter's side. This way, Twitter platform would allow the developer to use it's api using this account. 
 #### 2.1.2 Functional Requirements
-- An application must be created on Twitter's side. See this [link](https://apps.twitter.com) for more information.
-- Twitter provides a very good and detailed documentation for it's api. See this [link](https://dev.twitter.com/overview/api) for more information.
+- An application must be created on Twitter's side. See this [link](https://apps.twitter.com) for more information. Twitter provides a very good and detailed documentation for it's api. See this [link](https://dev.twitter.com/overview/api) for more information.
 
 ### 2.2 Membership System
 
