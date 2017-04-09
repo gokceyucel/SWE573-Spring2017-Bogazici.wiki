@@ -2,9 +2,11 @@
 
 ## 1. Introduction
 
-### 1.1 Project Overview (TODO: Elaborate this)
+### 1.1 Project Overview
 
 The purpose of this document is to describe requirements of the application. More details can be found [here](https://github.com/gokceyucel/SWE573-Spring2017-Bogazici/wiki). 
+
+This requirements specification document is designed for an application developing for motorcyclists. The application will be designed to be a registry and resource to which it's user can apply for almost anything that might come to mind related to motorcycle, such as maintenance records, touring places, participated tours, upcoming events, perhaps records of accidents that he has made etc.
 
 ## 2. System Overview
 
