@@ -25,10 +25,16 @@ Twitter offers applications the ability to issue authenticated requests on behal
 - An access token should be acquired by making a post request to the api with a Base64 encoded api_key and api_secret. These keys should have been obtained in previous step. See this [link](https://dev.twitter.com/oauth/application-only) for more information.
 - Obtained access token should be kept in order to make further requests to Twitter Api.
 
-### 2.3 Rest API Requirements
+### 2.3 Users
 
 #### 2.3.1 Overview
-A rest API should be implemented so that the mobile and/or web clients of the system can use it as a back-end.
+There will be 2 kind of users for this application. Super User and Regular User. Super user would be the administrator which will review and manage system data over the application. Regular users of the application will be able to create their own profiles which they will be able to enter various information about motorcycles and their activities.
 
 ### 2.3.2 Functional Requirements
-- Express framework will be used for api implementation.
+- A super user should be created upon first deployment.
+- Super user should be able to modify all user data.
+- Users should be able to sign-up & sign-in using their Google, Facebook, Twitter accounts.
+- Users should be able to add their motorcycle details along with some photos.
+- Users should be able to specify their locations.
+
+
