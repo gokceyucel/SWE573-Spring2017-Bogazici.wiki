@@ -4,6 +4,7 @@
 1. A Pc running one of the following operating systems: Linux, MacOS, Windows.
 2. git should be installed. [https://git-scm.com/](https://git-scm.com/)
 3. NodeJS should be installed. (v6.9+) [https://nodejs.org/](https://nodejs.org/)
+4. config.json should be copied in ./src directory.
 
 ### How to build from source
 1. Get the source code
@@ -30,6 +31,14 @@
 
     `npm run dev`
 
-7. Open a web browser and go to http://localhost:8080 (If port 8080 is not available or listening by another service, you can always provide another port using environment variables)
+7. Debug application
+
+    `npm run debug`
+
+8. Open a web browser and go to http://localhost:8080 (If port 8080 is not available or listening by another service, you can always provide another port using environment variables)
 
     `PORT=9999 npm start`
+
+9. Build distribution
+
+    `npm run build`
