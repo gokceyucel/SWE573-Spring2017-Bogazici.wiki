@@ -4,8 +4,8 @@
 2. A modern web browser.
 ### Usage
 1. Go to https://573.gkcycl.host/app/auth
-2. Sign-in using Twitter account.
-3. After Twitter sign-in, you should have been redirected to the applications's welcome page.
+2. Press the button and sign-in using your Twitter account.
+3. After Twitter sign-in, you should have been redirected to the applications's welcome page with your Twitter username displayed on top of the page.
 4. Press 'Get Location' button and allow the browser to access your geo-location.
 5. After pressing 'Get Location' button, an indicator should appear to demonstrate loading process while the world map is initialising.
 6. After the loading complete, a map should have been appeared centered to your current location.
