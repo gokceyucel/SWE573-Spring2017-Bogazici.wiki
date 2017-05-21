@@ -8,16 +8,28 @@
 ### How to build from source
 1. Get the source code
 
-    ``git clone https://github.com/gokceyucel/SWE573-Spring2017-Bogazici.git``
+    `git clone https://github.com/gokceyucel/SWE573-Spring2017-Bogazici.git`
+
 2. Get into the folder
-    ```cd SWE573-Spring2017-Bogazici```
+
+    `cd SWE573-Spring2017-Bogazici`
+
 3. Download project dependencies
-    ````npm install````
+
+    `npm install`
+
 4. Run tests
+
     `npm run test`
+
 5. Run application
+
     `npm start`
+
 6. Run application in development mode with live reload
+
     `npm run dev`
+
 7. Open a web browser and go to http://localhost:8080 (If port 8080 is not available or listening by another service, you can always provide another port using environment variables)
+
     `PORT=9999 npm start`
