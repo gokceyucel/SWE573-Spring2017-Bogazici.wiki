@@ -7,6 +7,7 @@
 
 ### How to build from source
 1. Get the source code
+
     ``git clone https://github.com/gokceyucel/SWE573-Spring2017-Bogazici.git``
 2. Get into the folder
     ```cd SWE573-Spring2017-Bogazici```
