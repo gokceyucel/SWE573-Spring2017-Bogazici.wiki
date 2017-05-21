@@ -18,4 +18,5 @@
     npm start
 6. Run application in development mode with live reload
     npm run dev
-
+7. Open a web browser and go to http://localhost:8080 (If port 8080 is not available or listening by another service, you can always provide another port using environment variables)
+    PORT=9999 npm start
