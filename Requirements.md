@@ -30,13 +30,29 @@ Twitter offers applications the ability to issue authenticated requests on behal
 ### 2.3 Users
 
 #### 2.3.1 Overview
-There will be 2 kind of users for this application. Super User and Regular User. Super user would be the administrator which will review and manage system data over the application. Regular users of the application will be able to create their own profiles which they will be able to enter various information about motorcycles and their activities.
+There will be 1 kind of user for this application, a regular User which will be able to register and login using their existing twitter account. User can see nearby tweets around himself on a live map.
 
 ### 2.3.2 Functional Requirements
-- A super user should be created upon first deployment.
-- Super user should be able to modify all user data.
-- Users should be able to sign-up & sign-in using their Google, Facebook, Twitter accounts.
-- Users should be able to add their motorcycle details along with some photos.
+- Users should be able to sign-up & sign-in using their Twitter account.
 - Users should be able to specify their locations.
+- Users should be able to see their Twitter username after signed-in.
+- Google Maps api should be implemented.
+- User should see himself on the map at his current location.
+- User should be able to see markers around himself.
+- User should be able to see tweets by clicking the markers.
+- User should be able to drag the map and markers should be updated based on the current location.
 
+### 2.4 Continuous Integration
 
+### 2.4.1 Overview
+A continuous integration system would ensure the server is running the latest versioned code all the time. This will both ease the development and deployment processes as well as reducing manual tasks which are both time consuming and error prone.
+
+### 2.4.2 Functional Reuirements
+- TeamCity will be used as a continuous integration server.
+- CI Server should have been deployed. 
+- CI Server should be hooked to the project repositories' master branch.
+- CI Server should be triggered when some piece of code is pushed to the master branch of the repository.
+- CI Server should be able to get the source code after triggered.
+- CI Server should be able to install project dependencies.
+- CI Server should be able to run tests.
+- CI Server should be able to deploy the code if all tests are passed.
