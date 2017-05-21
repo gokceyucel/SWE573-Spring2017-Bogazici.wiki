@@ -1,1 +1,21 @@
-### Api
+# Api
+## Api & Web Application
+### Prequisites
+1. A Pc running one of the following operating systems: Linux, MacOS, Windows.
+2. git should be installed. [https://git-scm.com/](https://git-scm.com/)
+3. NodeJS should be installed. (v6.9+) [https://nodejs.org/](https://nodejs.org/)
+
+### How to build from source
+1. Get the source code
+    git clone https://github.com/gokceyucel/SWE573-Spring2017-Bogazici.git
+2. Get into the folder
+    cd SWE573-Spring2017-Bogazici
+3. Download project dependencies
+    npm install
+4. Run tests
+    npm run test
+5. Run application
+    npm start
+6. Run application in development mode with live reload
+    npm run dev
+
