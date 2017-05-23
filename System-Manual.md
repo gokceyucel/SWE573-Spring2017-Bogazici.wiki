@@ -48,8 +48,13 @@
 * `/api`
 Returns Api version number
 
+* `/api/access-token?oauth_token={oauth_token}&oauth_verifier={oauth_verifier}`
+Requires 'oauth_token' and 'oauth_verifier' as params.
+Returns access-token to be used in Twitter login page.
+
 * `/api/request-token`
-Returns Twitter request token based on the registered application
+Returns Twitter request token based on the registered application.
 
 * `/tweets/{query}/{location}`
+Requires tweet query and location information (41.029138102,54.1902912) as params.
 Returns geolocation based tweets.
