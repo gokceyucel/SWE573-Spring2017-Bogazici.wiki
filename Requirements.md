@@ -55,4 +55,5 @@ A continuous integration system would ensure the server is running the latest ve
 - CI Server should be able to get the source code after triggered.
 - CI Server should be able to install project dependencies.
 - CI Server should be able to run tests.
+- CI Server should get sensitive config data from a private repository before deployment.
 - CI Server should be able to deploy the code if all tests are passed.
