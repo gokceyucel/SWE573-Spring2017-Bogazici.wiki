@@ -1,4 +1,7 @@
-# Web App
+# User Manual
+
+## Web App
+
 ### Prerequisites
 1. A user should have a Twitter account to be able to sign-in by using it.
 2. A modern web browser.
@@ -14,7 +17,7 @@
 9. By clicking the marker, a popup should appear giving the full tweet of the current search.
 10. Try to click and drag the map around. New marks should appear based on the current map's centered location.
 
-# Android Mobile App
+## Android Mobile App
 ### Prerequisites
 1. Upon application start, if user has not signed in before, 'Sign in with Twitter' labeled button should appear.
 2. Press the button, this would redirect the user to the twitter's web site through mobile phone's default browser, and asks for user credentials.
