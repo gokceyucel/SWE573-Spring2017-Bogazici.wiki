@@ -1,5 +1,7 @@
-# Api
+# System Manual
+
 ## Api & Web Application
+
 ### Prequisites
 1. A Pc running one of the following operating systems: Linux, MacOS, Windows.
 2. git should be installed. [https://git-scm.com/](https://git-scm.com/)
@@ -44,7 +46,8 @@
     `npm run build`
 
 
-### Api endpoints
+## Api endpoints
+
 * `/api`
 Returns Api version number
 
