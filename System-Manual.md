@@ -42,3 +42,14 @@
 9. Build distribution
 
     `npm run build`
+
+
+### Api endpoints
+* /api
+Returns Api version number
+
+* /api/request-token
+Returns Twitter request token based on the registered application
+
+* /tweets/{query}/{location}
+Returns geolocation based tweets.
