@@ -45,11 +45,11 @@
 
 
 ### Api endpoints
-* /api
+* `/api`
 Returns Api version number
 
-* /api/request-token
+* `/api/request-token`
 Returns Twitter request token based on the registered application
 
-* /tweets/{query}/{location}
+* `/tweets/{query}/{location}`
 Returns geolocation based tweets.
