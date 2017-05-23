@@ -3,8 +3,8 @@
 ## Web App
 
 ### Prerequisites
-1. A user should have a Twitter account to be able to sign-in by using it.
-2. A modern web browser.
+- A user should have a Twitter account to be able to sign-in by using it.
+- A modern web browser.
 ### Usage
 1. Go to https://573.gkcycl.host/app/auth
 2. Press the button and sign-in using your Twitter account.
@@ -19,9 +19,9 @@
 
 ## Android Mobile App
 ### Prerequisites
-Android Sdk Version v4.1+
-Internet connection
-Location service
+- Android Sdk Version v4.1+
+- Internet connection
+- Location service
 ### Usage
 1. Upon application start, if user has not signed in before, 'Sign in with Twitter' labeled button should appear.
 2. Press the button, this would redirect the user to the twitter's web site through mobile phone's default browser, and asks for user credentials.
