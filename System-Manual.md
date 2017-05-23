@@ -53,7 +53,7 @@ Requires 'oauth_token' and 'oauth_verifier' as params.
 Returns access-token to be used in Twitter login page.
 
 * `/api/request-token`
-Returns Twitter request token based on the registered application.
+Generates and returns Twitter request token based redirect url for user authentication.
 
 * `/tweets/{query}/{location}`
 Requires tweet query and location information (41.029138102,54.1902912) as params.
