@@ -19,6 +19,10 @@
 
 ## Android Mobile App
 ### Prerequisites
+Android Sdk Version v4.1+
+Internet connection
+Location service
+### Usage
 1. Upon application start, if user has not signed in before, 'Sign in with Twitter' labeled button should appear.
 2. Press the button, this would redirect the user to the twitter's web site through mobile phone's default browser, and asks for user credentials.
 3. After sign-in, twitter should redirect the user back to the application. Note that there are 2 client side applications of the project and this redirect rule would go to the https://573.gkcycl.host/app/auth/welcome in browser by default. However, as this android application has a rule to intervene redirection to this domain, the user should have been redirected back to the application instead of web page.
